@@ -15,10 +15,11 @@ A REST backend for documenting Palestinian villages (team project, backend contr
 - Public visitor endpoints: browse and search villages with pagination and filtering, village details, governorates, and anonymous suggestions for new villages or corrections, with validation and clear error responses
 - Enriched village data by integrating Wikidata
 - Unit and integration tests with JUnit, Mockito and Testcontainers; CI with GitHub Actions and SonarCloud quality checks
-- Repo: <!-- TODO: paste the Qaryati repo link here -->
+- Repo: [Qaryati_API](https://github.com/sadeelabuhelweh-eng/Qaryati_API)
 
 ## Other projects
 
+- [**task**](https://github.com/sadeelabuhelweh-eng/task): a lightweight background job queue for Python with retries, scheduling, crash recovery and a web dashboard, built on SQLite with no runtime dependencies
 - [**ai-student-assistant**](https://github.com/sadeelabuhelweh-eng/ai-student-assistant): AI study assistant web app (JavaScript, Vite, Tailwind)
 - **Graph Coloring Solver**: Python + Tkinter app for solving graph coloring problems
 
